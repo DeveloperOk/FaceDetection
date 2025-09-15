@@ -41,6 +41,19 @@ android {
 
 dependencies {
 
+    //OpenCV
+    implementation("org.opencv:opencv:4.12.0")
+
+    // CameraX
+    implementation("androidx.camera:camera-core:1.3.1")
+    implementation("androidx.camera:camera-camera2:1.3.1")
+    implementation("androidx.camera:camera-lifecycle:1.3.1")
+    implementation("androidx.camera:camera-view:1.3.1")
+    implementation("androidx.camera:camera-extensions:1.3.1")
+    // Needed for CameraPreviewView in Compose
+    implementation("androidx.camera:camera-video:1.3.1")
+
+
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.activity.compose)
